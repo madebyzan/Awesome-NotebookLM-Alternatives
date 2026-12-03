@@ -79,7 +79,7 @@ Whether you're a student looking for study aids, a researcher analyzing thousand
   Local-first, privacy-focused knowledge base with powerful AI integrations and object-based note organization. 🔐
 
 - **[Knovum](https://github.com/madebyzan/knovum)**  
-  Local-first AI knowledge workspace on an infinite canvas. Notes, web pages, recordings and documents become cited answers and finished work, with on-device AI. Free and open source (MIT). 🧠
+  A desktop NotebookLM alternative where the sources themselves live in the workspace — audio and video included — and answers cite the exact page, paragraph or timestamp. Search, transcription and OCR run on your machine and you bring the model (Ollama or any OpenAI-compatible endpoint). Free and open source, MIT licensed, macOS and Windows; no account, no paid tier.
 
 - **[Logseq](https://github.com/logseq/logseq)**  
   Open-source outliner and knowledge base with strong plugin ecosystem for AI summarization. 📓
